@@ -1,6 +1,6 @@
 # ДЗ 1 pro, предсказание цены машины
 
-Приложение: https://ССЫЛКА.streamlit.app
+Приложение: https://hw1-ml-pro-car-price-enjicmagic.streamlit.app
 
 В репозитории ноутбук, model.pickle (Ridge + scaler + OneHotEncoder + медианы), cars_train_clean.csv для графиков, app.py и requirements.txt.
 
